@@ -1,25 +1,25 @@
 export const colors = {
-  bg: '#F6F3FB',
+  bg: '#F3F7F5',
   card: '#FFFFFF',
-  text: '#2F2A3F',
-  muted: '#7A7391',
-  faint: '#B9B2CC',
-  border: '#E8E2F2',
+  text: '#25332F',
+  muted: '#6B7B76',
+  faint: '#B2C2BC',
+  border: '#DFE9E5',
 
-  lavender: '#8E7CC3',
-  lavenderSoft: '#E9E3F7',
-  sleep: '#7D86D9', // "Elaludt"
-  sleepSoft: '#E3E6FA',
+  primary: '#4E9A8B',
+  primarySoft: '#DCEFEA',
+  sleep: '#5B98C6', // "Elaludt"
+  sleepSoft: '#DDEAF5',
   wake: '#F2A584', // "Felébredt"
   wakeSoft: '#FDE9DF',
-  mint: '#6CC3AA',
-  mintSoft: '#DDF3EC',
+  mint: '#7CC49A',
+  mintSoft: '#E2F3E8',
   butter: '#F4CF6B',
   butterSoft: '#FCF3D7',
   rose: '#E58FA5',
   roseSoft: '#FBE4EA',
-  night: '#5B5F9E',
-  nightSoft: '#DCDDF0',
+  night: '#3E6887',
+  nightSoft: '#D8E4ED',
   danger: '#D9667B',
 };
 

@@ -130,7 +130,7 @@ export default function Home() {
 
           <Card>
             <Pressable onPress={() => setWhyOpen((o) => !o)} accessibilityRole="button">
-              <Text style={{ color: colors.lavender, fontWeight: '700' }}>Miért ez az ajánlás? {whyOpen ? '▲' : '▼'}</Text>
+              <Text style={{ color: colors.primary, fontWeight: '700' }}>Miért ez az ajánlás? {whyOpen ? '▲' : '▼'}</Text>
             </Pressable>
             {whyOpen && (
               <View style={{ marginTop: space.s }}>
@@ -186,7 +186,7 @@ export default function Home() {
 
 function NextSleepCard({ rec, now }: { rec: NonNullable<ReturnType<typeof useToday>['recommendation']>; now: number }) {
   const status = statusFor(now, rec.earliest, rec.latest);
-  const tone = status === 'overdue' ? colors.roseSoft : status === 'inWindow' ? colors.mintSoft : colors.lavenderSoft;
+  const tone = status === 'overdue' ? colors.roseSoft : status === 'inWindow' ? colors.mintSoft : colors.primarySoft;
   let line: string;
   if (status === 'early' || status === 'soon') line = `még ${formatCountdown(rec.earliest - now)} a kezdetéig`;
   else if (status === 'inWindow') line = `Most ideális · még ${formatCountdown(rec.latest - now)}`;
@@ -243,6 +243,6 @@ const styles = StyleSheet.create({
   nextCard: { borderRadius: radius.l, padding: space.xl, marginBottom: space.m, alignItems: 'center' },
   nextLabel: { fontSize: font.body, fontWeight: '700', color: colors.muted },
   nextRange: { fontSize: 36, fontWeight: '800', color: colors.text, fontVariant: ['tabular-nums'], marginVertical: space.xs },
-  countdown: { fontSize: font.h2, fontWeight: '700', color: colors.lavender, fontVariant: ['tabular-nums'] },
+  countdown: { fontSize: font.h2, fontWeight: '700', color: colors.primary, fontVariant: ['tabular-nums'] },
   nextMeta: { fontSize: font.tiny, color: colors.muted, marginTop: space.s, textAlign: 'center' },
 });

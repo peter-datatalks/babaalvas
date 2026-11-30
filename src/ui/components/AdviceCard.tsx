@@ -24,7 +24,7 @@ export function AdviceCard({ rec, ageWeeks, feeding, lastNight, now }: {
       <Muted style={{ marginTop: 4 }}>Késői jelek (már túlfáradt lehet): {advice.cues.late.join(', ')}</Muted>
 
       <Pressable onPress={() => setOpen((o) => !o)} accessibilityRole="button" style={{ paddingVertical: space.m }}>
-        <Text style={{ color: colors.lavender, fontWeight: '700' }}>{open ? 'Kevesebb ▲' : 'Altatási ötletek és tanácsok ▼'}</Text>
+        <Text style={{ color: colors.primary, fontWeight: '700' }}>{open ? 'Kevesebb ▲' : 'Altatási ötletek és tanácsok ▼'}</Text>
       </Pressable>
       {open ? (
         <View>
@@ -37,7 +37,7 @@ export function AdviceCard({ rec, ageWeeks, feeding, lastNight, now }: {
             </View>
           ))}
           <Pressable onPress={() => router.push('/tanacsok')} style={{ paddingVertical: space.m }}>
-            <Text style={{ color: colors.lavender, fontWeight: '700' }}>Összes tanács →</Text>
+            <Text style={{ color: colors.primary, fontWeight: '700' }}>Összes tanács →</Text>
           </Pressable>
         </View>
       ) : null}

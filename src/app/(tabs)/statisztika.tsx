@@ -43,9 +43,9 @@ export default function Stats() {
         <DayNav value={endKey} onChange={setEndKey} />
       ) : (
         <Row style={{ justifyContent: 'space-between', marginBottom: space.m }}>
-          <Text onPress={() => shift(-1)} style={{ color: colors.lavender, fontWeight: '700', padding: space.s }}>◀ Korábbi</Text>
+          <Text onPress={() => shift(-1)} style={{ color: colors.primary, fontWeight: '700', padding: space.s }}>◀ Korábbi</Text>
           <Text style={{ fontWeight: '700', color: colors.text }}>{formatShortDate(keys[0])} – {formatShortDate(keys[keys.length - 1])}</Text>
-          <Text onPress={() => shift(1)} style={{ color: endKey < today ? colors.lavender : colors.faint, fontWeight: '700', padding: space.s }}>Későbbi ▶</Text>
+          <Text onPress={() => shift(1)} style={{ color: endKey < today ? colors.primary : colors.faint, fontWeight: '700', padding: space.s }}>Későbbi ▶</Text>
         </Row>
       )}
 

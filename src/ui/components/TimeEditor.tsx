@@ -77,7 +77,7 @@ export function TimeEditorModal({
 }
 
 const styles = StyleSheet.create({
-  backdrop: { flex: 1, backgroundColor: 'rgba(47,42,63,0.35)' },
+  backdrop: { flex: 1, backgroundColor: 'rgba(37,51,47,0.35)' },
   sheet: { backgroundColor: colors.card, borderTopLeftRadius: radius.l, borderTopRightRadius: radius.l, padding: space.l, paddingTop: space.s },
   handle: { alignSelf: 'center', width: 44, height: 5, borderRadius: 3, backgroundColor: colors.border, marginBottom: space.m },
   sheetTitle: { fontSize: font.h2, fontWeight: '700', color: colors.text, marginBottom: space.m, textAlign: 'center' },

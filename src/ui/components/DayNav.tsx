@@ -13,7 +13,7 @@ export function DayNav({ value, onChange, label, maxKey = dayKey(Date.now()) }: 
     <Pressable accessibilityRole="button" accessibilityLabel={dir < 0 ? 'Előző nap' : 'Következő nap'} disabled={!enabled}
       onPress={() => { tap(); onChange(addDaysToKey(value, dir)); }}
       style={{ padding: space.m, opacity: enabled ? 1 : 0.25 }}>
-      <Ionicons name={dir < 0 ? 'chevron-back' : 'chevron-forward'} size={26} color={colors.lavender} />
+      <Ionicons name={dir < 0 ? 'chevron-back' : 'chevron-forward'} size={26} color={colors.primary} />
     </Pressable>
   );
   return (
@@ -22,7 +22,7 @@ export function DayNav({ value, onChange, label, maxKey = dayKey(Date.now()) }: 
       <Pressable style={{ flex: 1, alignItems: 'center' }} onPress={() => onChange(maxKey)} accessibilityLabel="Ugrás a mai napra">
         {label ? <Text style={{ fontSize: font.tiny, color: colors.muted, fontWeight: '700' }}>{label}</Text> : null}
         <Text style={{ fontSize: font.body, fontWeight: '700', color: colors.text, textAlign: 'center' }}>{formatLongDate(value)}</Text>
-        {value !== maxKey ? <Text style={{ fontSize: font.tiny, color: colors.lavender }}>Vissza a mai naphoz</Text> : null}
+        {value !== maxKey ? <Text style={{ fontSize: font.tiny, color: colors.primary }}>Vissza a mai naphoz</Text> : null}
       </Pressable>
       {btn(1, canNext)}
     </View>

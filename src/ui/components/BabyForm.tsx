@@ -49,7 +49,7 @@ export function BabyForm({ initial, onSubmit, submitLabel, onCancel }: {
     <View>
       <Field label="Baba neve" value={name} onChangeText={setName} placeholder="pl. Lili" autoCapitalize="words" returnKeyType="next" />
       <Field label="Születési dátum (ÉÉÉÉ.HH.NN)" value={birth} onChangeText={setBirth} placeholder="2026.08.17" keyboardType="numbers-and-punctuation" />
-      {agePreview ? <Text style={{ color: colors.lavender, fontWeight: '700', marginTop: -space.s, marginBottom: space.m }}>Életkor: {agePreview}</Text> : null}
+      {agePreview ? <Text style={{ color: colors.primary, fontWeight: '700', marginTop: -space.s, marginBottom: space.m }}>Életkor: {agePreview}</Text> : null}
       <Label>Etetés</Label>
       <View style={{ marginBottom: space.m }}>
         <ChipGroup allowNone={false} value={feeding} onChange={(v) => v && setFeeding(v)}

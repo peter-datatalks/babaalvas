@@ -15,7 +15,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#EEE9F8",
+        "backgroundColor": "#E4F0EC",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -28,8 +28,8 @@
       "output": "single",
       "name": "Babaalvás",
       "shortName": "Babaalvás",
-      "themeColor": "#8E7CC3",
-      "backgroundColor": "#F6F3FB",
+      "themeColor": "#4E9A8B",
+      "backgroundColor": "#F3F7F5",
       "lang": "hu"
     },
     "plugins": [
@@ -39,7 +39,7 @@
       [
         "expo-notifications",
         {
-          "color": "#8E7CC3",
+          "color": "#4E9A8B",
           "defaultChannel": "altatas"
         }
       ],

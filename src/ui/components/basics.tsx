@@ -69,9 +69,9 @@ export function BigButton({
 }
 
 export function Button({
-  label, onPress, kind = 'soft', color = colors.lavender, small, disabled, style,
+  label, onPress, kind = 'soft', color = colors.primary, small, disabled, style,
 }: { label: string; onPress: () => void; kind?: 'solid' | 'soft' | 'ghost'; color?: string; small?: boolean; disabled?: boolean; style?: StyleProp<ViewStyle> }) {
-  const bg = kind === 'solid' ? color : kind === 'soft' ? colors.lavenderSoft : 'transparent';
+  const bg = kind === 'solid' ? color : kind === 'soft' ? colors.primarySoft : 'transparent';
   const fg = kind === 'solid' ? '#fff' : color;
   return (
     <Pressable
@@ -88,7 +88,7 @@ export function Button({
   );
 }
 
-export function Chip({ label, selected, onPress, color = colors.lavender }: { label: string; selected?: boolean; onPress: () => void; color?: string }) {
+export function Chip({ label, selected, onPress, color = colors.primary }: { label: string; selected?: boolean; onPress: () => void; color?: string }) {
   return (
     <Pressable
       accessibilityRole="button"
@@ -143,7 +143,7 @@ export function ToggleRow({ label, value, onChange, sub }: { label: string; valu
         <Text style={styles.body}>{label}</Text>
         {sub ? <Muted>{sub}</Muted> : null}
       </View>
-      <Switch value={value} onValueChange={onChange} trackColor={{ true: colors.lavender, false: colors.border }} thumbColor="#fff" />
+      <Switch value={value} onValueChange={onChange} trackColor={{ true: colors.primary, false: colors.border }} thumbColor="#fff" />
     </View>
   );
 }
@@ -166,7 +166,7 @@ export function Stepper({ label, value, onChange, step = 5, min = -Infinity, max
 export function Loading() {
   return (
     <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bg }}>
-      <ActivityIndicator color={colors.lavender} size="large" />
+      <ActivityIndicator color={colors.primary} size="large" />
     </View>
   );
 }
@@ -178,7 +178,7 @@ export const styles = StyleSheet.create({
   sub: { fontSize: font.small, color: colors.muted, marginTop: 2 },
   card: {
     backgroundColor: colors.card, borderRadius: radius.l, padding: space.l, marginBottom: space.m,
-    shadowColor: '#5B4B8A', shadowOpacity: 0.06, shadowRadius: 12, shadowOffset: { width: 0, height: 4 }, elevation: 1,
+    shadowColor: '#2F5A50', shadowOpacity: 0.06, shadowRadius: 12, shadowOffset: { width: 0, height: 4 }, elevation: 1,
   },
   sectionLabel: { fontSize: font.small, fontWeight: '700', color: colors.muted, textTransform: 'uppercase', letterSpacing: 0.6, marginBottom: space.s, marginTop: space.s },
   label: { fontSize: font.small, color: colors.muted, marginBottom: space.xs, fontWeight: '600' },

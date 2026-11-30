@@ -19,8 +19,8 @@ writeFileSync(join(dist, 'manifest.json'), JSON.stringify({
   start_url: `${base}/`,
   scope: `${base}/`,
   display: 'standalone',
-  background_color: '#F6F3FB',
-  theme_color: '#8E7CC3',
+  background_color: '#F3F7F5',
+  theme_color: '#4E9A8B',
   icons: [{ src: `${base}/icon.png`, sizes: '1024x1024', type: 'image/png', purpose: 'any' }],
 }, null, 2));
 
@@ -29,7 +29,7 @@ let html = readFileSync(indexPath, 'utf8');
 const head = [
   `<script src="${base}/coi-serviceworker.js"></script>`,
   `<link rel="manifest" href="${base}/manifest.json">`,
-  `<meta name="theme-color" content="#8E7CC3">`,
+  `<meta name="theme-color" content="#4E9A8B">`,
   `<meta name="apple-mobile-web-app-capable" content="yes">`,
   `<meta name="mobile-web-app-capable" content="yes">`,
   `<meta name="apple-mobile-web-app-title" content="Babaalvás">`,
