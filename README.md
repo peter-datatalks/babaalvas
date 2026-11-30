@@ -2,6 +2,8 @@
 
 Magyar nyelvű, offline működő alváskövető iOS-re és Androidra (React Native + Expo SDK 58, TypeScript, SQLite).
 
+**Élő webes verzió:** https://peter-datatalks.github.io/babaalvas/ – telefonon megnyitva a böngésző „Hozzáadás a kezdőképernyőhöz” menüjével appként is használható. Az adatok csak az adott böngészőben tárolódnak; értesítést a webes verzió nem küld.
+
 A szülő reggel rögzíti a kelést, napközben az **ELALUDT** / **FELÉBREDT** gombot nyomja. Az app minden ébredés után kiszámolja a következő ajánlott altatás **időintervallumát** (életkor, napszak, előző alvás hossza, napi alvásszám, korábbi napok mintázata és a szülő egyéni beállításai alapján), és kíméletes, életkorhoz igazított tanácsokat ad.
 
 ## Funkciók
@@ -68,6 +70,12 @@ eas submit -p ios
 Az EAS a tanúsítványokat és profilokat automatikusan kezeli. Helyi build (`npx expo run:ios`) teljes Xcode-ot igényel – ezen a gépen jelenleg csak a Command Line Tools van telepítve.
 
 Bundle ID / package: `hu.babaalvas.app` (az `app.json`-ban átírható – publikálás előtt érdemes a saját domainedre cserélni). Az ikon jelenleg az Expo alapértelmezett ikonja (`assets/`).
+
+## Webes verzió (GitHub Pages)
+
+Minden `main`-re pusholáskor a `.github/workflows/deploy-pages.yml` lefuttatja a típusellenőrzést és a teszteket, majd elkészíti és kiteszi a webes buildet ide: https://peter-datatalks.github.io/babaalvas/
+
+Helyben ugyanez: `EXPO_BASE_URL=/babaalvas npm run build:web` (kimenet: `dist/`). A böngészős SQLite-hoz „cross-origin isolated” oldal kell; mivel a GitHub Pages nem küld ilyen fejléceket, a `coi-serviceworker.js` állítja be őket (a `scripts/postbuild-web.mjs` teszi bele a buildbe).
 
 ## 5. Hol tárolódnak az adatok?
 
