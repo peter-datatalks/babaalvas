@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Babaalvás",
+    "slug": "babaalvas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "hu.babaalvas.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#EEE9F8",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "hu.babaalvas.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "name": "Babaalvás",
+      "shortName": "Babaalvás",
+      "themeColor": "#8E7CC3",
+      "backgroundColor": "#F6F3FB",
+      "lang": "hu"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-sharing",
+      [
+        "expo-notifications",
+        {
+          "color": "#8E7CC3",
+          "defaultChannel": "altatas"
+        }
+      ],
+      "expo-font"
+    ],
+    "scheme": "babaalvas"
+  }
+}
